@@ -1,1 +1,1 @@
-![MT7623](www.github.com/wtolkien/meta-mediatek/MT7623.jpg)
+!(www.github.com/wtolkien/meta-mediatek/MT7623.jpg)
