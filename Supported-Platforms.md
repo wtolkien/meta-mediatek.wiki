@@ -1,4 +1,4 @@
-As of 04/2018 I'm aware of 4 available hardware platforms that use the MT7623:
+As of 04/2018 there are at least 4 available hardware platforms that use the MT7623:
 
 * the original MTK evaluation board (MT7623A), which is offered by [AsiaRF](http://www.asiarf.com/product-view-404.html) as the 'GeekForce' board.
 * The Banana Pi R2 (MT7623N) from [SinoVoip](http://www.banana-pi.org/r2.html), probably the most widely available board.
