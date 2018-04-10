@@ -1,6 +1,1 @@
-# MT7623 SoC
-# Supported Devices
-## BananaPi R2
-## Eval Board
-## Gainstrong SoM
-## UniElec Router
+![MT7623](www.github.com/wtolkien/meta-mediatek/MT7623.jpg)
